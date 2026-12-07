@@ -14,7 +14,7 @@ import org.junit.jupiter.params.ParameterizedTest;
         return Stream.of(...);
     }
 @CsvSource, @CsvFileSource
-@ArgumentsSource, custom ArgumentsProvider
+!!! @ArgumentsSource, custom ArgumentsProvider
 
 2023
 https://reflectoring.io/tutorial-JUnit5-parameterized-tests/
