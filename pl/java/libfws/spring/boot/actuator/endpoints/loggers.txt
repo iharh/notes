@@ -1,1 +1,21 @@
-loggers
+*****
+Чтобы увидеть SQL от Hibernate, задайте DEBUG для org.hibernate.SQL через Actuator. Перезапуск не нужен, если endpoint loggers уже доступен.
+
+Его экспонирование настраивают заранее:
+management.endpoints.web.exposure.include=health,loggers
+
+Внутри защищённого контура сначала посмотрите текущую настройку:
+curl http://localhost:8080/actuator/loggers/org.hibernate.SQL
+
+Сохраните configuredLevel, затем включите DEBUG:
+curl -X POST \
+  http://localhost:8080/actuator/loggers/org.hibernate.SQL \
+  -H 'Content-Type: application/json' \
+  -d '{"configuredLevel":"DEBUG"}'
+
+Воспроизведите нужный запрос и верните прежний уровень таким же POST. Если configuredLevel был null, тело {} снимет отдельную настройку и вернёт наследование.
+
+Пример рассчитан на стандартный путь Actuator и запросы с необходимой авторизацией. Endpoint позволяет менять уровни логирования, поэтому доступ к нему должен быть ограничен.
+
+Формат запросов — в документации Spring Boot 
+https://docs.spring.io/spring-boot/api/rest/actuator/loggers.html
