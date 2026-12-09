@@ -1,4 +1,7 @@
 qa
 https://stackoverflow.com/questions/10697463/resolve-git-merge-conflicts-in-favor-of-their-changes-during-a-pull
 
+git checkout --ours path/to/file
 git checkout --theirs path/to/file
+
+https://stackoverflow.com/questions/9823692/resolving-a-both-added-merge-conflict-in-git
