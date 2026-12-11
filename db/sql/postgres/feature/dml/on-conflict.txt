@@ -3,3 +3,6 @@ https://www.prisma.io/dataguide/postgresql/inserting-and-modifying-data/insert-o
 https://www.postgresqltutorial.com/postgresql-tutorial/postgresql-upsert/
 
 ON CONFLICT (field_id) DO UPDATE SET field_name = EXCLUDED.field_name;
+
+get-or-create
+https://habr.com/ru/articles/1117104/
