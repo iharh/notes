@@ -1,0 +1,15 @@
+http://projects.spring.io/spring-vault/
+https://github.com/spring-projects/spring-vault
+https://docs.spring.io/spring-vault/docs/current/reference/html/index.html
+    ! no "enabled" property
+
+https://developer.hashicorp.com/vault/api-docs/libraries
+
+https://spring.io/guides/gs/vault-config/
+    https://github.com/spring-guides/gs-vault-config
+        https://github.com/spring-guides/gs-vault-config/blob/main/complete/src/main/resources/application.properties
+
+https://www.testcontainers.org/modules/vault/
+https://github.com/testcontainers/testcontainers-java/tree/main/modules/vault
+https://github.com/testcontainers/testcontainers-java/blob/main/modules/vault/src/main/java/org/testcontainers/vault/VaultContainer.java
+    /v1/sys/health -> 200

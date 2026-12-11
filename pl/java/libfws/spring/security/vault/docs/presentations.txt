@@ -1,0 +1,13 @@
+2020
+CodeForgeYT - Java Spring Boot - Vault Integration Configuration - Reading Secrets from Secret Storage of 12:43
+    https://www.youtube.com/watch?v=MaTDiKp_IrA
+https://www.baeldung.com/vault
+    $ vault server -config ./vault-test.hcl
+    storage "file" {
+        path = "./vault-data"
+    }
+    listener "tcp" {
+        address = "127.0.0.1:8200"
+        tls_cert_file = "./src/test/vault-config/localhost.cert"
+        tls_key_file = "./src/test/vault-config/localhost.key"
+    }
