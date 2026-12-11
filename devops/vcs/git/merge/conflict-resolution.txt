@@ -5,3 +5,6 @@ git checkout --ours path/to/file
 git checkout --theirs path/to/file
 
 https://stackoverflow.com/questions/9823692/resolving-a-both-added-merge-conflict-in-git
+
+2026
+https://tproger.ru/articles/kak-razrewit-konflikt-sliyaniya-v-git-merge-rebase-i-otkat
