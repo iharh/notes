@@ -2,6 +2,12 @@ https://github.com/telegramdesktop/tdesktop/releases
 
 https://admin.rpmfusion.org/pkgdb/package/free/telegram-desktop/
 
+https://github.com/dx314/telegram-install-linux
+https://github.com/dx314/telegram-install-linux/blob/main/install_telegram.sh
+wget https://raw.githubusercontent.com/dx314/telegram-install-linux/main/install_telegram.sh
+~/Applications/Telegram/
+    
+
 2025
 https://discussion.fedoraproject.org/t/telegram-desktop-cannot-be-installed-on-fedora-43/171652/
     wget -O telegram.tar.xz https://telegram.org/dl/desktop/linux
