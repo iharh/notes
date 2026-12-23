@@ -1,2 +1,10 @@
 2024
 https://habr.com/ru/articles/823776/
+
+startup
+https://docs.spring.io/spring-boot/api/rest/actuator/startup.html
+https://docs.spring.io/spring-boot/reference/features/spring-application.html
+
+var app = new SpringApplication(App.class);
+app.setApplicationStartup(new BufferingApplicationStartup(2048));
+app.run(args);
